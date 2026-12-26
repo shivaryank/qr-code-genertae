@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Site QR Code</title>
+  <!-- Load open-source QRCode.js library -->
+  <script src="https://cloudflare.com"></script>
+</head>
+<body>
+
+  <!-- Container where the QR code will appear -->
+  <div id="qrcode"></div>
+
+  <script>
+    // Automatically generates a QR code for your live GitHub Pages URL
+    new QRCode(document.getElementById("qrcode"), {
+      text: "https://shivaryank.github.io/Kareena-s-booking-page/", // Or replace with a fixed string like "https://github.io"
+      width: 200,
+      height: 200,
+      colorDark: "#000000",
+      colorLight: "#ffffff",
+      correctLevel: QRCode.CorrectLevel.H
+    });
+  </script>
+
+</body>
+</html>
